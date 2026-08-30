@@ -1,0 +1,92 @@
+.options
+{
+    color:black;
+    font-size:23px;
+    height:30px;
+    width:150px;
+   /* border-style:solid;
+    border-width: 3px;
+    border-color:orange; */
+    margin-bottom: 25px;
+    padding-left:20px;
+    padding-top:25px;
+    /*background-color:cornsilk;*/
+    text-align: center;
+}
+#outer{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    background-color: cornsilk;
+    justify-content: space-evenly;
+    align-items: center ;
+    border-style:solid;
+    border-width: 3px;
+    border-color:orange;
+}
+#inner{
+    color:black;
+    background-color:cornsilk;
+    border-width:8px;
+    border-style:solid;
+    border-color:orange;
+    margin-top:200px;
+
+}
+
+/*blueprint*/
+h1{
+    height:50px;
+    width:650px;
+    background-color: rgba(213,199,134,0.6);
+    padding-top: 2px;
+}
+.outerroom{
+    background-color: rgba(213, 199, 134,0.9);
+    height:360px;
+    width:380px;
+    margin-left:10px;
+    text-align: center;
+}
+#rooms{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-evenly;
+    margin-top:100px;
+    margin-bottom:100px;
+}
+.common{
+    height:320px;
+    width:350px;
+    background-size:cover;
+    border-radius:10px;
+    margin-left:10px;
+    align-content:center;
+    color:cornsilk;
+    font-weight:350;
+    font-style:bold;
+    font-size:20px;
+}
+#room1{
+    background-image:url("https://cdn.britannica.com/46/93846-050-EDA09DD6/Washington-Monument-Washington-DC.jpg");
+}
+#room2
+{
+background-image:url("https://5.imimg.com/data5/SELLER/Default/2023/2/YE/UO/VJ/9107407/beautiful-abstract-frameless-wall-painting-for-home-springfield.jpg")
+}
+#room3
+{
+    background-image:url("https://thumbs.dreamstime.com/b/machine-learning-hand-robots-touching-binary-data-futuristic-artificial-intelligence-ai-big-visualization-brain-representing-148214285.jpg");
+}
+body{
+background-image:url("https://images.pexels.com/photos/31895020/pexels-photo-31895020/free-photo-of-majestic-interior-of-mysore-palace-in-karnataka.jpeg?auto=compress&cs=tinysrgb&w=1600");
+background-size:contain;
+}
+h3{
+    height:50px;
+    width:200px;
+    background-color:cornsilk;
+    border-style:bold;
+    align-content:center;
+    padding-top:2px;
+}
