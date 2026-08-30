@@ -90,3 +90,21 @@ h3{
     align-content:center;
     padding-top:2px;
 }
+
+/*animations and transformations*/
+/*#newnew{
+    font-size: 10px;
+    animation: Stages 4s forwards;
+    transform: rotate(1deg);
+    transform: scale(1,2);
+    transform: skew(30deg);
+}
+@keyframes Stages{
+    from{
+        font-size: 10px;
+    }
+    to{
+        font-size:80px;
+        height:180px;
+    }
+}*/
